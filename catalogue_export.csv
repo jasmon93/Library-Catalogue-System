@@ -1,0 +1,6 @@
+item_id,item_type,title,year,author,isbn,issue_number,is_borrowed
+B001,Book,Harry Potter and the Philosopher's Stone,1997,J.K. Rowling,9780747532699,,1
+B002,Book,The Hobbit (Illustrated Edition),1937,J.R.R. Tolkien,9780261102217,,0
+B003,Book,Clean Code,2008,Robert C. Martin,9780132350884,,0
+M001,Magazine,National Geographic,2024,,,Vol. 245 No. 3,0
+M002,Magazine,Time,2024,,,Issue 12,0
